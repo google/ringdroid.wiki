@@ -2,12 +2,10 @@
 
 Here are some videos that show people using Ringdroid!
 
-<table>
-  <tr><td>[Learn how to use Ringdroid from CNet Video](http://cnettv.cnet.com/2001-1_53-50004290.html)</td></tr>
-  <tr><td>[Watch this video](http://www.phonedog.com/cell-phone-videos/t-mobile-g1-review-phone-and-ringtones.aspx) of Noah Kravitz of phonedog.com creating a ringtone using Ringdroid!</td></tr>
-  <tr><td>[Ringdroid - Android App Review](http://www.youtube.com/watch?v=ExE8XA7-4v4)</td></tr>
-  <tr><td>[How to put Ringtones on Droid HD](http://www.youtube.com/watch?v=AnAZ829lDVo)</td></tr>
-</table>
+* [Learn how to use Ringdroid from CNet Video](http://cnettv.cnet.com/2001-1_53-50004290.html)
+* [Watch this video](http://www.phonedog.com/cell-phone-videos/t-mobile-g1-review-phone-and-ringtones.aspx) of Noah Kravitz of phonedog.com creating a ringtone using Ringdroid!
+* [Ringdroid - Android App Review](http://www.youtube.com/watch?v=ExE8XA7-4v4)
+* [How to put Ringtones on Droid HD](http://www.youtube.com/watch?v=AnAZ829lDVo)
 
 ## Put songs on your SD card
 
