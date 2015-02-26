@@ -5,6 +5,7 @@ For users:
   * [FAQ](FAQ)
   * [User Guide](Using-Ringdroid)
   * [Screenshots](Screenshots)
+  * [APKs](APKs)
 
 For developers:
 
