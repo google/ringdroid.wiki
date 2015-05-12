@@ -1,4 +1,4 @@
-![](../images/header.png)
+![](https://github.com/google/ringdroid/wiki/images/header.png)
 
 **Ringdroid is now on GitHub!**
 
@@ -52,4 +52,4 @@ Supported file formats right now include:
 * 3GPP/AMR (this is the format used when you record sounds directly on the handset)
 * OGG
 
-![](../images/ringdroid_screenshot_2_small.png)
+![](https://github.com/google/ringdroid/wiki/images/ringdroid_screenshot_2_small.png)
