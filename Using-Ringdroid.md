@@ -15,12 +15,6 @@ For Mac users, you will need to use [Android File Transfer](https://www.android.
 
 Android supports common file formats like MP3 and AAC (iTunes, unprotected).  It does NOT support WMA files.
 
-## Tips
-
-### Download songs from the Amazon MP3 store
-
-Use the Amazon MP3 application to purchase music. Any MP3 purchased via Amazon can be edited using Ringdroid.
-
-### Download songs from your Google Play library
+## Tip: Download songs from your Google Play library
 
 Even though you can download songs from your Google Play library on your mobile using directly the Play Music app, Ringdroid is not able to see them. To use songs from your Google Play library, you will actually need to download them on your computer first (following these [instructions](https://support.google.com/googleplay/answer/1250232)), then copy them on your SD card. **WARNING:** as of 05/14/15 we recommend using Google Play Music for Chrome, as you can download songs to you computer an unlimited amount of times. If you use Safari, IE, or Firefox, you can download a song to your computer only two times (please carefully read the instructions for more details since this may have changed since this page has been written).

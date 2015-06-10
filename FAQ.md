@@ -1,5 +1,24 @@
 # Frequently Asked Questions
 
+* [How do I use Ringdroid? I don't even know where to start!](#how-do-i-use-ringdroid-i-dont-even-know-where-to-start)
+* [Why does Ringdroid only show some of my songs and not all of them?](#why-does-ringdroid-only-show-some-of-my-songs-and-not-all-of-them)
+* [I still don't see all of my files!](#i-still-dont-see-all-of-my-files)
+* [Why can't I get the latest version of Ringdroid?](#why-cant-i-get-the-latest-version-of-ringdroid)
+* [What are the permissions required by Ringdroid, and why are they needed?](#what-are-the-permissions-required-by-ringdroid-and-why-are-they-needed)
+* [How do I delete ringtones I created?](#how-do-i-delete-ringtones-i-created)
+* [What information is sent if I opt-in to sending anonymous data to Ringdroid.com?](#what-information-is-sent-if-i-opt-in-to-sending-anonymous-data-to-ringdroidcom)
+* [I clicked "OK to send", but I don't want Ringdroid collecting that information anymore!](#i-clicked-ok-to-send-but-i-dont-want-ringdroid-collecting-that-information-anymore)
+* [I assigned a ringtone to a contact, but it didn't work!](#i-assigned-a-ringtone-to-a-contact-but-it-didnt-work)
+* [No matter where I move the sliders, it always plays the song from the beginning](#no-matter-where-i-move-the-sliders-it-always-plays-the-song-from-the-beginning)
+* [I got an error while saving](#i-got-an-error-while-saving)
+* [It sounds distorted or funny!](#it-sounds-distorted-or-funny)
+* [I can't hear the alarm!](#i-cant-hear-the-alarm)
+* [How do I zoom?](#how-do-i-zoom)
+* [I see advertisements in the app. Is my Ringdroid authentic?](#i-see-advertisements-in-the-app-is-my-ringdroid-authentic)
+* [I have a feature request](#i-have-a-feature-request)
+* [I found a bug!](#i-found-a-bug)
+* [Can I help?](#can-i-help)
+
 ## How do I use Ringdroid? I don't even know where to start!
 
 See [[Using Ringdroid]].
@@ -34,6 +53,20 @@ You can still download and install an older version of Ringdroid using one of th
 
 If you installed Ringdroid manually you may have to uninstall it first before being able to install the latest version from the Play Store.
 
+## What are the permissions required by Ringdroid, and why are they needed?
+
+Here is the list of permissions required by Ringdroid (version 2.7.2 and above):
+
+  * **Read/Modify Contacts**: Ringdroid lets you easily assign ringtones to specific contacts.
+  It therefore needs to have access to your list of contacts and have permission to modify them to
+  set the ringtone.
+  * **Modify System Settings**: This permission is required to set your default phone ringtone
+  or notification ringtone directly from Ringdroid.
+  * **Read/Modify Contents on External Storage**: Ringdroid saves the new ringtones on the external
+  storage (e.g. SD card) and so needs access to it.
+  * **Record Audio**: Ringdroid needs access to the microphone so that you can record your own
+  ringtone instead of using one of your music files.
+  
 ## How do I delete ringtones I created?
 
 Just open Ringdroid, long-press on the name of a sound and choose Delete from the pop-up menu.
