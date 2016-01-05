@@ -8,50 +8,45 @@ To play with Ringdroid on the Emulator if you're not a developer, see [[Emulator
 
 First, download the Android SDK from this location:
 
-http://code.google.com/android/download.html
+https://developer.android.com/sdk/index.html
 
-# Option 1: Apache Ant
+# Option 1: Gradle
 
-There are two ways to build Android applications: using Apache Ant (a command-line tool, similar to working with a Makefile) or using an Eclipse plug-in (a full graphical IDE).  The instructions for Ant are here; for Eclipse, see below.
+There are two ways to build Android applications: using Gradle (a command-line tool, similar to working with a Makefile) or using Android Studio (a full graphical IDE).  The instructions for Gradle are here; for Android Studio, see below.
 
-If you choose to use Apache Ant, put the path to the "tools" directory from the SDK into your path, and then run this command to generate a build.xml file:
-
-{{{android update project -n ringdroid -t 2 -p .}}}
+If you choose to use Gradle, you need to have an environment variable JAVA\_HOME pointing to your Java SDK and another one ANDROID\_HOME pointing to your Android SDK.
 
 To build, just run:
 
-{{{ant debug}}}
+```./gradlew build```
 
-This will generate a debug Android package (.apk) file in the "bin" directory, which you can install on an Android emulator or on an actual handset.  Ringdroid won't work without an SD Card, so you should make sure that you create an SD Card disk image if you're going to try Ringdroid with an emulator.
-
-For information on how to run the emulator and set up an SD card, see: http://code.google.com/android/reference/emulator.html
+This will generate a debug Android package (.apk) file in the "./app/build/outputs/apk/" directory, which you can install on an Android emulator or on an actual handset.  Ringdroid won't work without an SD Card, so you should make sure that you create an SD Card disk image if you're going to try Ringdroid with an emulator (for information on how to run the emulator and set up an SD card, see: http://developer.android.com/tools/help/emulator.html).
 
 Once your emulator is running, use this command to install the debug APK on your emulator:
 
-{{{adb install -r bin/ringdroid-debug.apk}}}
+```adb install -r ./app/build/outputs/apk/app-debug.apk```
 
 This same command works if you have a handset attached via USB.  Use the "-d" and "-e" commands to direct an install to the device or emulator, respectively.
 
-# Option 2: Eclipse
+# Option 2: Android Studio
 
-Someone who uses Eclipse should write this section specifically for Ringdroid.  In the meantime, see these links:
+You can download Android Studio here: https://developer.android.com/sdk/index.html.
 
-  - Download Eclipse: http://www.eclipse.org/downloads/
+Once you have Android Studio up and running, you can import the Ringdroid project using "Import project (Eclipse ADT, Gradle, etc.)" or File -> New -> Import Project... Then select build.gradle (the one in the root directory, not app/build.gradle).
 
-  - Installing the Eclipse plug-in: http://code.google.com/android/intro/installing.html#installingplugin
+Now you can start the app by clicking on the Run icon, or Run -> Run 'app'. This will build and install Ringdroid on the connected device.
 
 # Release
 
 For development team members only:
 
-http://code.google.com/android/intro/develop-and-debug.html
+http://developer.android.com/tools/publishing/app-signing.html
 
-```
-ant release
-cp bin/ringdroid-unsigned.apk bin/Ringdroid.apk
-jarsigner -keystore ringdroid.keystore bin/Ringdroid.apk ringdroid
-```
+You can either modify app/build.gradle as explained in the [Signing in Release Mode](http://developer.android.com/tools/publishing/app-signing.html#release-mode) section.
+Or you can create the signed APK using Android Studio:
+Go to Build -> Generate Signed APK...
+Select the "app" module, enter the path to the keystore and the passwords, and then choose the destination folder before clicking on Finish.
 
-Initial key generated with:
+The initial key was generated with:
 
-{{{keytool -genkey -keystore ringdroid.keystore -alias ringdroid -validity 10000}}}
+```keytool -genkey -keystore ringdroid.keystore -alias ringdroid -validity 10000```
